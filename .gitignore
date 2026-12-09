@@ -1,0 +1,5 @@
+build/
+SafarExpress
+SafarExpress.exe
+data/ticket_*.txt
+safar.tgz
